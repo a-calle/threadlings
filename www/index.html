@@ -706,7 +706,7 @@ function openRecharge() {
 let adTimer = null;
 // ---------------------------------------------------------------- ads + purchases (native only; web keeps the simulated versions)
 const NATIVE = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
-const ADS_TEST = true; // TODO release: set to false to serve real ads (never tap your own real ads)
+const ADS_TEST = false; // TODO release: set to false to serve real ads (never tap your own real ads)
 const AD_IDS = ADS_TEST
   ? { rewarded: 'ca-app-pub-3940256099942544/5224354917', inter: 'ca-app-pub-3940256099942544/1033173712' }
   : { rewarded: 'ca-app-pub-8984191487406696/7141836761', inter: 'ca-app-pub-8984191487406696/9158333859' };
